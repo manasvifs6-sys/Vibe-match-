@@ -1,0 +1,6 @@
+{
+  "name": "Music Vibe Matcher",
+  "description": "Snap or upload a photo to analyze its mood, pick your preferred language, and discover the perfect matching playlist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
